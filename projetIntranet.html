@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- favicon -->
+    <link rel="icon" href="images/favicon.ico" />
+
+    <!-- remixicons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.css"
+        integrity="sha512-OQDNdI5rpnZ0BRhhJc+btbbtnxaj+LdQFeh0V9/igiEPDiWE2fG+ZsXl0JEH+bjXKPJ3zcXqNyP4/F/NegVdZg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/style.css" />
+
+    <title>Projet Intranet</title>
+</head>
+
+<body class="projetIntranet">
+
+    <!--==== Header ====-->
+    <div data-include="partials/header.html"></div>
+
+    <main class="main">
+        <section class="project__detail section">
+            <h1 class="section__title">Détail du Projet :<br><br> <span id="project__detail_subtitle">Développement d'un
+                    Intranet pour Alcose Développements </span></h1>
+
+            <div class="project__content">
+                <div class="project__text">
+                    <h2 class="section__title">Introduction</h2>
+                    <p>Dans le cadre de ma formation au sein de l’AFPA de Brest, j'ai réalisé un stage chez Alcose
+                        Développements.
+                        Mon objectif était de développer un Intranet pour remplacer Notion.</p>
+                </div>
+
+                <div class="project__text">
+                    <h2 class="section__title">Contexte et Objectifs</h2>
+                    <p>Alcose Développements, une ESN créée en 2020, avait besoin d'un Intranet pour centraliser les
+                        informations et les documents internes.</p>
+                </div>
+
+                <div class="project__text">
+                    <h2 class="section__title">Fonctionnalités Clés</h2>
+                    <ul>
+                        <li>Accès interne sécurisé par contrôle d'adresse IP</li>
+                        <li>Gestion des actualités avec prévisualisation et mise en avant</li>
+                        <li>Administration sécurisée</li>
+                        <li>Interface responsive</li>
+                    </ul>
+                </div>
+
+                <div class="project__text">
+                    <h2 class="section__title">Technologies Utilisées</h2>
+                    <ul>
+                        <li>Environnement : Windows, serveur IIS, Visual Studio</li>
+                        <li>Architecture : MVC avec ASP.NET (C#)</li>
+                        <li>Base de données : Microsoft SQL Server, Entity Framework</li>
+                        <li>Front-end : Bootstrap 5, jQuery</li>
+                        <li>Sécurité : ASP.NET, JavaScript</li>
+                        <li>Gestion de version : Git (Ungit)</li>
+                    </ul>
+                </div>
+
+                <div class="project__text">
+                    <h2 class="section__title">Défis et Solutions</h2>
+                    <p>Un des principaux défis était de garantir la sécurité des données internes,
+                        ce qui a été résolu grâce à l'utilisation des fonctionnalités de sécurité d'ASP.NET et des
+                        validations
+                        côté client.</p>
+                </div>
+            </div>
+
+            <div class="centered-section">
+                <h2 class="section__title">Galerie d'Images</h2>
+                <div class="slider__container">
+                    <div class="slider__content">
+                        <div class="slider__single">
+                            <img class="slider__single__image" src="images/formulaire_connexion.webp"
+                                alt="Capture d'écran du formulaire de connexion">
+                            <h2 class="slider__single__title">Capture d'écran du formulaire de connexion</h2>
+                        </div>
+                        <div class="slider__single">
+                            <img class="slider__single__image" src="images/liste_actualites.webp"
+                                alt="Capture d'écran de la liste d'actualité">
+                            <h2 class="slider__single__title">Capture d'écran de la page d'accueil : la liste des
+                                actualités</h2>
+                        </div>
+                        <div class="slider__single">
+                            <img class="slider__single__image" src="images/liste_actualites_responsive_mobile.webp"
+                                alt="Capture d'écran du responsive de la liste d'actualité">
+                            <h2 class="slider__single__title">Capture d'écran du responsive de la page d'accueil</h2>
+                        </div>
+                        <div class="slider__single">
+                            <img class="slider__single__image" src="images/formulaire_create_annulation.webp"
+                                alt="Capture d'écran du formulaire de création d'une actualité">
+                            <h2 class="slider__single__title">Capture d'écran du formulaire de création d'une actualité
+                            </h2>
+                        </div>
+                        <div class="slider__single">
+                            <img class="slider__single__image"
+                                src="images/liste_actualites_modal_confirmation_suppression.webp"
+                                alt="Capture d'écran de la modale de confirmation de suppression d'une actualité">
+                            <h2 class="slider__single__title">Capture d'écran de la modale de confirmation de suppression
+                                d'une actualité</h2>
+                        </div>
+                        <div class="slider__single">
+                            <img class="slider__single__image" src="images/page_statique_arrets.webp"
+                                alt="Capture d'écran d'une page du site">
+                            <h2 class="slider__single__title">Capture d'écran d'une page du site</h2>
+                        </div>
+                        <div class="slider__single">
+                            <img class="slider__single__image" src="images/schema-base-de-donnees-Intranet.webp"
+                                alt="Capture d'écran du schéma de la base de données">
+                            <h2 class="slider__single__title">Capture d'écran du schéma de la base de données</h2>
+                        </div>
+                    </div>
+                </div>
+                <div class="project__detail__download">
+                    <h2 class="section__title">Téléchargements</h2>
+                    <a href="pdf/rapport_stage_prjet_Intranet.pdf" class="button" target="_blank">Télécharger le Rapport
+                        de Stage</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <div data-include="partials/footer.html"></div>
+
+    <!-- main js -->
+    <script src="scripts/loadHTML.js"></script>
+    <script src="scripts/main.js"></script>
+    <!-- Carrousel JS -->
+    <script src="scripts/carrousel.js"></script>
+</body>
+
+</html>

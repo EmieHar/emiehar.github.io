@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- favicon -->
+    <link rel="icon" href="images/favicon.ico" />
+
+    <!-- remixicons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.2.0/remixicon.css"
+        integrity="sha512-OQDNdI5rpnZ0BRhhJc+btbbtnxaj+LdQFeh0V9/igiEPDiWE2fG+ZsXl0JEH+bjXKPJ3zcXqNyP4/F/NegVdZg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/style.css" />
+
+    <title>Projet Mini-Jeu Python</title>
+
+</head>
+
+<body class="projetIntranet">
+
+    <!--==== Header ====-->
+    <div data-include="partials/header.html"></div>
+
+    <main class="main">
+        <section class="project__detail section">
+            <h1 class="section__title">Détail du Projet : <br><br><span id="project__detail_subtitle">Développement d'un
+                    Mini Jeu Shoot'em up</span></h1>
+
+            <div class="project__content">
+                <div class="project__text">
+                    <h2 class="section__title">Introduction</h2>
+                    <p>J'ai développé un mini jeu "Shoot'em up" dans le cadre de ma formation en utilisant Python avec
+                        la bibliothèque Pygame. Ce projet visait à pratiquer et à apprendre les concepts de
+                        développement de jeux en Python.</p>
+                </div>
+
+                <div class="project__text">
+                    <h2 class="section__title">Contexte et Objectifs</h2>
+                    <p>Le jeu a été développé comme un exercice pour améliorer mes compétences en Python et explorer le
+                        développement de jeux vidéo simples. Il était destiné à être un projet d'apprentissage
+                        personnel.</p>
+                </div>
+
+                <div class="project__text">
+                    <h2 class="section__title">Fonctionnalités Clés</h2>
+                    <ul>
+                        <li>Mécanique de jeu basique de type "Shoot'em up"</li>
+                        <li>Contrôle d'un vaisseau spatial et tir sur des ennemis à l'aide des touches du clavier :
+                            <ul>
+                                <li>Touche Espace pour tirer des missiles</li>
+                                <li>Flèches directionnelles pour le mouvement du vaisseau</li>
+                            </ul>
+                        </li>
+                        <li>Gestion des collisions et des points</li>
+                        <li>Intégration de graphismes simples et de sons basiques</li>
+                    </ul>
+                </div>
+
+                <div class="project__text">
+                    <h2 class="section__title">Technologies Utilisées</h2>
+                    <ul>
+                        <li>Environnement : Visual Studio Code</li>
+                        <li>Langage : Python</li>
+                        <li>Librairie : Pygame</li>
+                        <li>Modules : random pour la génération aléatoire</li>
+                        <li>Sons : pygame.mixer pour la gestion des sons</li>
+                        <li>Sprites : pygame.sprite pour la gestion des objets du jeu</li>
+                        <li>Événements : pygame.event pour la gestion des interactions utilisateur</li>
+                    </ul>
+                </div>
+
+                <div class="project__text">
+                    <h2 class="section__title">Défis et Solutions</h2>
+                    <p>Le défi principal était de comprendre et de mettre en œuvre les mécanismes de jeu avec Pygame,
+                        notamment la gestion des sprites, des événements et des interactions utilisateur. Ce projet m'a
+                        permis de surmonter ces défis en utilisant des ressources en ligne et des tutoriels pour
+                        apprendre Pygame.</p>
+                </div>
+            </div>
+
+            <div class="centered-section">
+                <div id="game__container">
+                    <h2 class="section__title">Vidéo de démonstration</h2>
+                    <video width="800" height="600" controls>
+                        <source src="images/demo_mini_jeu.mp4" type="video/mp4">
+                        Votre navigateur ne supporte pas la balise vidéo.
+                    </video>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <div data-include="partials/footer.html"></div>
+
+    <!--main js-->
+    <script src="scripts/loadHTML.js"></script>
+    <script src="scripts/main.js"></script>
+
+</body>
+
+</html>
